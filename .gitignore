@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+#push
+# Generated simulation data
+simulation_data*/
+
+# Replicate-level analysis results
+results_rq1/rho_*/
+results_rq2/rq2_replicates.csv
+results_rq2/rq2_screening_diagnostics_replicates.csv
+results_rq3/rho_*/
+
+# Local Python files
+__pycache__/
+.venv/
+.DS_Store
